@@ -1,0 +1,56 @@
+/* css/auth.css - Authentication Page Styles */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.auth-box {
+    background: var(--dark-gray);
+    padding: 3rem;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 450px;
+    border: 2px solid var(--medium-gray);
+}
+
+.auth-box h2 {
+    color: var(--primary-orange);
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.auth-box p {
+    color: var(--text-gray);
+    margin-bottom: 2rem;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--text-gray);
+}
+
+.auth-switch a {
+    color: var(--primary-orange);
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.auth-switch a:hover {
+    color: var(--light-orange);
+}
+
+@media (max-width: 768px) {
+    .auth-box {
+        padding: 2rem;
+    }
+
+    .auth-box h2 {
+        font-size: 1.5rem;
+    }
+}

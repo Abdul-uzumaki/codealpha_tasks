@@ -1,0 +1,90 @@
+.whiteboard-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1a1a;
+}
+
+.whiteboard-header {
+  background-color: #2d2d2d;
+  padding: 15px 20px;
+  border-bottom: 2px solid #404040;
+}
+
+.whiteboard-header h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+}
+
+.whiteboard-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.color-picker {
+  display: flex;
+  gap: 8px;
+}
+
+.color-btn {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.active {
+  border-color: #4a9eff;
+  border-width: 3px;
+}
+
+.brush-size {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brush-size label {
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.brush-size input {
+  width: 100px;
+}
+
+.brush-size span {
+  font-size: 14px;
+  color: #4a9eff;
+  min-width: 40px;
+}
+
+.clear-btn {
+  background-color: #ff4444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: auto;
+}
+
+.clear-btn:hover {
+  background-color: #cc0000;
+}
+
+.whiteboard-canvas {
+  flex: 1;
+  background-color: white;
+  cursor: crosshair;
+  touch-action: none;
+}

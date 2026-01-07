@@ -1,0 +1,217 @@
+.fileshare-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1a1a;
+  overflow-y: auto;
+}
+
+.fileshare-header {
+  background-color: #2d2d2d;
+  padding: 20px;
+  border-bottom: 2px solid #404040;
+}
+
+.fileshare-header h3 {
+  margin: 0 0 5px 0;
+  font-size: 20px;
+}
+
+.fileshare-header .subtitle {
+  color: #b0b0b0;
+  font-size: 14px;
+}
+
+.fileshare-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.send-file-section {
+  background-color: #2d2d2d;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.send-file-section h4 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  color: #4a9eff;
+}
+
+.file-input-group {
+  margin-bottom: 15px;
+}
+
+.select-file-btn {
+  background-color: #4a9eff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.select-file-btn:hover {
+  background-color: #3d8cdd;
+}
+
+.selected-file {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-name {
+  color: #e0e0e0;
+  font-weight: 500;
+}
+
+.file-size {
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.recipient-group {
+  margin-bottom: 15px;
+}
+
+.recipient-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.recipient-group select {
+  width: 100%;
+  background-color: #3d3d3d;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.send-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+.send-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.transfers-section,
+.received-files-section {
+  background-color: #2d2d2d;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.transfers-section h4,
+.received-files-section h4 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  color: #4a9eff;
+}
+
+.transfer-item {
+  background-color: #3d3d3d;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.transfer-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.transfer-name {
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.transfer-direction {
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #555;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #4a9eff;
+  transition: width 0.3s;
+}
+
+.progress-text {
+  font-size: 12px;
+  color: #b0b0b0;
+}
+
+.received-file-item {
+  background-color: #3d3d3d;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.file-icon {
+  font-size: 32px;
+}
+
+.file-meta {
+  color: #b0b0b0;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.download-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.download-btn:hover {
+  background-color: #45a049;
+}
+
+.no-users-message {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+  font-size: 14px;
+}

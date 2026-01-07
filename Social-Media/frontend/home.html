@@ -1,0 +1,38 @@
+<!-- home.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/feed.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🔥 SocialHub</div>
+        <div class="nav-links">
+            <a href="home.html" class="active">Home</a>
+            <a href="#" id="navProfile">Profile</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="feed-container">
+        <div class="create-post">
+            <h3>Create Post</h3>
+            <form id="createPostForm">
+                <div class="form-group">
+                    <textarea id="postContent" placeholder="What's on your mind?" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn">Post</button>
+            </form>
+        </div>
+
+        <div id="feedPosts" class="posts-container"></div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/feed.js"></script>
+</body>
+</html>

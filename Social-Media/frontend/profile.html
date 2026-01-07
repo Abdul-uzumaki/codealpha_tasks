@@ -1,0 +1,53 @@
+<!-- profile.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialHub - Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🔥 SocialHub</div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="#" id="navProfile" class="active">Profile</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="profile-avatar" id="profileAvatar"></div>
+            <div class="profile-info">
+                <h2 class="profile-name" id="profileName"></h2>
+                <div class="profile-username" id="profileUsername"></div>
+                <div class="profile-stats">
+                    <div class="stat">
+                        <div class="stat-number" id="postCount">0</div>
+                        <div class="stat-label">Posts</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" id="followerCount">0</div>
+                        <div class="stat-label">Followers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" id="followingCount">0</div>
+                        <div class="stat-label">Following</div>
+                    </div>
+                </div>
+                <div class="profile-bio" id="profileBio"></div>
+                <button class="follow-btn hidden" id="followBtn"></button>
+            </div>
+        </div>
+
+        <div id="profilePosts" class="posts-container"></div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/follow.js"></script>
+</body>
+</html>

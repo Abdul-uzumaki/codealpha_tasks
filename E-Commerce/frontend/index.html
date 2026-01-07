@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <h1 class="logo">ShopMart</h1>
+                <div class="nav-links">
+                    <a href="index.html">Products</a>
+                    <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                    <span id="user-info"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="hero">
+            <h2>Welcome to ShopMart</h2>
+            <p>Discover amazing products at great prices</p>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search products..." onkeyup="searchProducts()">
+            <span class="search-icon">🔍</span>
+        </div>
+
+        <div id="products-grid" class="products-grid">
+            <!-- Products will be loaded here -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        loadProducts();
+    </script>
+</body>
+</html>
